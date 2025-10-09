@@ -276,21 +276,22 @@ Yamal completed only 2 out of 8 dribble attempts against Mendes' side. Contained
 # Pattern Recognition
 What Elite Attackers Say:
 
-"He doesn't give you space to breathe"
-"You think you're past him, then he's back"
-"He reads you like a book"
+*  "He doesn't give you space to breathe"
+* "You think you're past him, then he's back"
+* "He reads you like a book"
 
-Common Tactical Outcome:
+# Common Tactical Outcome:
 Teams facing PSG are forced to switch play away from Mendes, running into Hakimi on the other side. This creates the double full-back trap that makes PSG's defense suffocating.
 
 # Conclusion
 The Complete Package
 Nuno Mendes isn't just one of the best left-backs in the world—he's redefining what the position means:
-✅ Defensive Excellence: Neutralizes elite attackers through anticipation, not aggression
-✅ Attacking Threat: #1 in progressive carries, elite transition speed
-✅ Tactical Intelligence: Operates in multiple roles seamlessly
-✅ Consistency: Performs at the highest level, week in, week out
-✅ Mentality: Silent, professional, relentlessly focused
+* Defensive Excellence: Neutralizes elite attackers through anticipation, not aggression
+* Attacking Threat: #1 in progressive carries, elite transition speed
+* Tactical Intelligence: Operates in multiple roles seamlessly
+* Consistency: Performs at the highest level, week in, week out
+* Mentality: Silent, professional, relentlessly focused
+
 The Bigger Picture
 In an era where full-backs are expected to do everything, Mendes actually delivers. He's not just defending space—he's controlling it. He's not just overlapping—he's creating advantages.
 At 22, with PSG's system maximizing his strengths and his relentless work ethic driving improvement, Nuno Mendes is on a trajectory to become a generational talent at his position.
