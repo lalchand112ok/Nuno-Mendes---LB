@@ -16,7 +16,7 @@ One of the best LB who has defending as well as attacking skills.
 * Conclusion
 
 # Introduction
-At just 22 years old, Nuno Mendes has established himself as one of Europe's most complete full-backs. This project provides an in-depth tactical and statistical analysis of how Mendes combines elite defensive capabilities with exceptional attacking output—a rare duality in modern football.
+At just 22 years old, Nuno Mendes has established himself as one of Europe's most complete full-backs. This project provides an in-depth tactical analysis of how Mendes combines elite defensive capabilities with exceptional attacking output—a rare duality in modern football.
 
 
 # Biography: From Lisbon to Paris
@@ -79,7 +79,6 @@ Nuno Mendes embodies the archetype of a quiet, focused professional whose game d
 # Private Individual
 
 * Shuns the spotlight despite playing for one of football's biggest clubs
-* Limited social media presence compared to peers
 * Focuses on continuous improvement rather than personal brand
 * Close-knit circle, maintains strong bonds with Portuguese teammates
 
@@ -99,7 +98,7 @@ Nuno Mendes embodies the archetype of a quiet, focused professional whose game d
 This personality manifests in his playing style: calculated, reliable, and devastatingly effective without unnecessary flair.
 
 # Defensive Mastery
-# The "You Shall Not Pass" Phenomenon
+# "You Shall Not Pass" Phenomenon
 Mendes has developed a defensive methodology that makes him one of the hardest full-backs to beat in Europe.
 # 1. Body Positioning Mastery
 # The Setup:
@@ -295,10 +294,4 @@ Nuno Mendes isn't just one of the best left-backs in the world—he's redefining
 The Bigger Picture
 In an era where full-backs are expected to do everything, Mendes actually delivers. He's not just defending space—he's controlling it. He's not just overlapping—he's creating advantages.
 At 22, with PSG's system maximizing his strengths and his relentless work ethic driving improvement, Nuno Mendes is on a trajectory to become a generational talent at his position.
-
-
-
-
-
-
 
