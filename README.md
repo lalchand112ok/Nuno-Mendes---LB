@@ -4,7 +4,7 @@ One of the best LB who has defending as well as attacking skills.
 # 📋 Table of Contents
 
 # Introduction
-* <li>Biography: From Lisbon to Paris</li>
+* Biography: From Lisbon to Paris
 * Personality Profile
 * Defensive Mastery
 * Attacking Output
@@ -284,60 +284,7 @@ What Elite Attackers Say:
 Common Tactical Outcome:
 Teams facing PSG are forced to switch play away from Mendes, running into Hakimi on the other side. This creates the double full-back trap that makes PSG's defense suffocating.
 
-🔬 Methodology
-Data Sources
-
-FBref / StatsBomb: Advanced metrics, progressive carries, xA
-Wyscout: Tactical positioning, heat maps, passing networks
-Sofascore: Match ratings, duel success rates
-Video Analysis: Personal observations from 20+ full matches
-
-Analysis Framework
-
-Quantitative: Statistical benchmarking vs top 50 LBs
-Qualitative: Tactical role analysis, positioning intelligence
-Comparative: Head-to-head vs elite attackers
-Longitudinal: Season-over-season development
-
-Limitations
-
-Data is from 2023-24 season (most recent complete dataset)
-Some metrics (like "anticipation") are qualitative assessments
-Cross-league comparisons have inherent style biases
-
-
-🔮 Future Projections
-Age 22: Just Getting Started
-Current Trajectory:
-
-Already top 3 LB in the world
-4+ years to reach prime (26-27)
-Room for improvement in:
-
-Crossing consistency
-Set-piece delivery
-Leadership/vocal communication
-
-
-
-Potential Ceiling:
-If Mendes continues developing:
-
-Best left-back in the world by 2026-27
-100+ caps for Portugal
-Potential move to Premier League or La Liga (Real Madrid has been linked)
-
-Evolution of the Position
-Mendes represents the future blueprint of full-back play:
-
-Explosive athleticism
-Tactical intelligence
-Defensive solidity + attacking output
-
-Quote:
-"When he runs, you see the rhythm of a winger. When he defends, the brain of a centre-back."
-
-🏆 Conclusion
+# Conclusion
 The Complete Package
 Nuno Mendes isn't just one of the best left-backs in the world—he's redefining what the position means:
 ✅ Defensive Excellence: Neutralizes elite attackers through anticipation, not aggression
@@ -348,26 +295,6 @@ Nuno Mendes isn't just one of the best left-backs in the world—he's redefining
 The Bigger Picture
 In an era where full-backs are expected to do everything, Mendes actually delivers. He's not just defending space—he's controlling it. He's not just overlapping—he's creating advantages.
 At 22, with PSG's system maximizing his strengths and his relentless work ethic driving improvement, Nuno Mendes is on a trajectory to become a generational talent at his position.
-If you want to understand modern full-back play, study Nuno Mendes.
-
-📚 References & Further Reading
-
-FBref Player Profile
-Wyscout Tactical Analysis Platform
-PSG Official Statistics
-UEFA Champions League Match Reports
-
-
-🤝 Contributing
-This is an ongoing analysis project. Contributions, suggestions, and discussions are welcome!
-Areas for Expansion:
-
-Heat map visualizations
-Radar chart comparisons with Davies, Hernández, Robertson
-Video compilation of key defensive actions
-Machine learning prediction models for positioning
-
-
 
 
 
