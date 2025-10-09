@@ -4,7 +4,7 @@ One of the best LB who has defending as well as attacking skills.
 # 📋 Table of Contents
 
 # Introduction
-* Biography: From Lisbon to Paris
+* <li>Biography: From Lisbon to Paris</li>
 * Personality Profile
 * Defensive Mastery
 * Attacking Output
